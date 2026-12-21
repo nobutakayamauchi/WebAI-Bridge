@@ -120,6 +120,17 @@ Both delegate the canonical paid runtime and share active-paid secret/environmen
 
 Hosted first-class Knowledge is a private server artifact bound to Package JSON by SHA-256. Lexical retrieval handles Japanese/CJK and indexes ASCII `_`/`-` compounds as both full terms and meaningful components; this was added after a real `ORACLE_FIXED_DOMAIN_...` fixture exposed a component-retrieval blind spot.
 
+## Reading test evidence
+
+| Evidence | What it establishes |
+| --- | --- |
+| [Paid page checks](runtime/tests/test_paid_ui.py) | Selected markup and script text are present. |
+| [Sale flow fixture](runtime/tests/test_creator_knowledge_sale_e2e.py) | The application handles simulated checkout, Knowledge and revocation through HTTP test clients. |
+| [Playwright mobile emulation](https://playwright.dev/python/docs/emulation) | When run, a browser can exercise rendering, taps and navigation for the selected device profile. Record the revision, browser and simulated services with the result. |
+| [Hosted acceptance](docs/GOAL_HOSTED_V1_PRODUCTION_STUDIO.md) | A real iPhone Safari run and live service checks apply only to the deployed revision tested. |
+
+A passing API test can coexist with a broken button. A green WebKit run alone cannot certify Safari on an iPhone or a live payment.
+
 ## What is still not claimed
 
 The repository does **not** yet claim generic production completion. Before the bounded Hosted v1 merge/release decision, the **latest exact PR head** still needs fixed-domain revalidation of:
@@ -139,7 +150,7 @@ See `deploy/README.md` and `docs/GOAL_HOSTED_V1_PRODUCTION_STUDIO.md` for the ex
 
 ## Origin / evidence
 
-The original dogfood evidence remains in `nobutakayamauchi/RS-AI-limit-development`, Issue #10 and Draft PR #11. This repository is now the product implementation source; the Limit Development repository remains an experimental evidence source.
+The original dogfood evidence remains in `nobutakayamauchi/RS-AI-limit-development`, Issue #10 and Draft PR #11. This repository retains public history and reviewed material. See the [public contribution boundary](AGENTS.md) before proposing new implementation work.
 
 ## License
 
