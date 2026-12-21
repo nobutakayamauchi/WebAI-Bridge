@@ -7,7 +7,8 @@ on:
 
 jobs:
   pytest:
-    runs-on: ubuntu-latest
+    # Keep the tested host baseline. The deployment guard requires a regular /usr/bin/env.
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: runtime
